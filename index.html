@@ -83,5 +83,5 @@ function rate(id,n){store.notes[id]=(store.notes[id]==n?0:n);if(store.notes[id])
 q.oninput=render;sel.onchange=render;
 document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.t;document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x==b));render()});
 render();
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js?v=2026-12-24.2');
 </script></body></html>
