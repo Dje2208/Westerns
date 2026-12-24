@@ -10,7 +10,7 @@ header{position:sticky;top:0;z-index:5;background:linear-gradient(#2a0f0a,#140b0
 .bar{height:100%;background:repeating-linear-gradient(45deg,#b91c1c 0 12px,#dc2626 12px 24px);width:0;transition:width .4s}
 .count{font-size:14px;color:#f3e5c3}.count b{color:#ffd977;font-size:18px}
 .controls{display:flex;gap:8px;margin-top:12px}input,select{flex:1;min-width:0;background:#fff8e6;color:#2a1608;border:2px solid #c9a227;border-radius:8px;padding:10px;font-size:16px;font-family:inherit}
-main{padding:14px 12px;max-width:760px;margin:auto}
+main{padding:14px 12px;max-width:760px;margin:auto;min-height:calc(100dvh - 230px)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
 .card{background:linear-gradient(#fff6dc,#ecd9a8);color:#2a1608;border:3px solid #7c2d12;border-radius:6px;overflow:hidden;box-shadow:0 6px 18px #0009;cursor:pointer;position:relative}
 .card.vu{outline:3px solid #15803d}
@@ -23,7 +23,7 @@ main{padding:14px 12px;max-width:760px;margin:auto}
 .meta{padding:9px 10px 11px}.meta h3{margin:0 0 3px;font-size:16px;line-height:1.15}.meta p{margin:0;font-size:12.5px;color:#5b3a1a}
 .badge{position:absolute;top:8px;right:8px;background:#15803d;color:#fff;font-family:Impact,sans-serif;letter-spacing:.1em;padding:4px 8px;border-radius:4px;transform:rotate(4deg);box-shadow:0 2px 6px #0008}
 .stars{color:#b45309;font-size:15px;letter-spacing:2px;min-height:18px}
-nav{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));background:#2a0f0ae6;backdrop-filter:blur(12px);border:2px solid #c9a227;border-radius:18px;display:flex;padding:6px;z-index:6}
+nav{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));transform:translateZ(0);will-change:transform;background:#2a0f0ae6;backdrop-filter:blur(12px);border:2px solid #c9a227;border-radius:18px;display:flex;padding:6px;z-index:6}
 nav button{flex:1;background:none;border:0;color:#e8c87a;font-family:Impact,sans-serif;letter-spacing:.08em;font-size:15px;padding:11px 2px;border-radius:12px;text-transform:uppercase}
 nav button.on{background:#b91c1c;color:#fff;box-shadow:0 0 14px #dc262688}
 dialog{border:4px double #c9a227;background:#fff6dc;color:#2a1608;border-radius:10px;max-width:min(92vw,520px);width:100%;padding:0;max-height:90vh;overflow:auto}
